@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maths and Physics Tutor | BSc Level Notes</title>
+    <style>
+        /* --- CORE COLORS & LAYOUT --- */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #000; color: #fff; margin: 0; line-height: 1.6; }
+        
+        /* The Header Gradient using your colors */
+        header { background: linear-gradient(135deg, #4b0082, #ff0000, #ffdb58, #008000); padding: 30px; text-align: center; border-bottom: 5px solid #ffdb58; box-shadow: 0 5px 15px rgba(0,0,0,0.5); }
+        header h1 { margin: 0; font-size: 2.5em; text-transform: uppercase; letter-spacing: 2px; text-shadow: 2px 2px 4px #000; color: #fff; }
+        header p { margin: 10px 0 0; color: #ffdb58; font-weight: bold; }
+
+        /* Navigation */
+        nav { background: #1a1a1a; padding: 15px; text-align: center; border-bottom: 2px solid #4b0082; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; transition: color 0.3s; }
+        nav a:hover { color: #ffdb58; }
+
+        /* Main Container */
+        .main-container { padding: 40px; max-width: 1200px; margin: auto; }
+
+        /* General Section Styling */
+        section { margin-bottom: 50px; }
+        h2 { text-transform: uppercase; border-left: 5px solid; padding-left: 15px; margin-bottom: 25px; text-shadow: 1px 1px 2px #000; }
+        
+        /* Button Style */
+        .btn { display: inline-block; background: #ff0000; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; transition: background 0.3s; border: none; cursor: pointer; }
+        .btn:hover { background: #b30000; }
+
+        /* =========================================
+           CONTENT SECTION DESIGNS 
+           ========================================= */
+
+        /* 1. NOTES SECTION (Purple Theme) */
+        #notes h2 { color: #a450ff; border-color: #4b0082; }
+        .notes-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-around; }
+        .note-card { background: #1a1a1a; border: 1px solid #4b0082; width: 30%; border-radius: 10px; padding: 20px; box-sizing: border-box; transition: transform 0.2s, box-shadow 0.2s; position: relative; }
+        .note-card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(164, 80, 255, 0.3); }
+        .note-card h3 { color: #a450ff; margin-top: 0; }
+        .note-card .file-type { position: absolute; top: 10px; right: 10px; background: #4b0082; color: #fff; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; text-transform: uppercase; }
+
+        /* 2. VIDEOS SECTION (Red & Yellow Theme) */
+        #videos h2 { color: #ffdb58; border-color: #ff0000; }
+        .video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin-bottom: 20px; border: 3px solid #ff0000; border-radius: 10px; background: #0c0c0c;}
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+        /* 3. ASSIGNMENTS SECTION (Green Theme) */
+        #assignments h2 { color: #00ff00; border-color: #008000; }
+        .assignment-list { background: #1a1a1a; border: 2px solid #008000; border-radius: 10px; padding: 0; list-style: none; }
+        .assignment-list li { padding: 15px 20px; border-bottom: 1px solid #008000; display: flex; justify-content: space-between; align-items: center; }
+        .assignment-list li:last-child { border-bottom: none; }
+        .assignment-list li a { color: #00ff00; text-decoration: none; font-weight: bold; }
+        .assignment-list li a:hover { text-decoration: underline; }
+        .deadline { background: #008000; color: #fff; padding: 3px 8px; border-radius: 4px; font-size: 0.8em; }
+
+        footer { background: #1a1a1a; padding: 20px; text-align: center; color: #888; border-top: 2px solid #ffdb58; margin-top: 50px;}
+
+        /* Responsive Design for smaller screens */
+        @media (max-width: 768px) {
+            .note-card { width: 100%; }
+            .content { flex-direction: column; padding: 20px; }
+            header h1 { font-size: 1.8em;}
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Maths and Physics Tutor</h1>
+        <p>Expert BSc Level Resources for Dedicated Students</p>
+    </header>
+
+    <nav>
+        <a href="#notes">Notes</a>
+        <a href="#videos">Videos</a>
+        <a href="#assignments">Assignments</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="main-container">
+
+        <section id="notes">
+            <h2>BSc Physics Notes</h2>
+            
+            <div class="notes-grid">
+                
+                <div class="note-card">
+                    <span class="file-type">PDF</span>
+                    <h3>The Segrè Chart</h3>
+                    <p>Understanding nuclear stability and decay patterns using the N-Z chart.</p>
+                    <a href="notes/segre_chart.pdf" class="btn">Download Note</a>
+                </div>
+                <div class="note-card">
+                    <span class="file-type">PDF</span>
+                    <h3>Nuclear Shell Model</h3>
+                    <p>Introduction to magic numbers, single-particle states, and potential wells.</p>
+                    <a href="notes/shell_model.pdf" class="btn">Download Note</a>
+                </div>
+
+                </div>
+        </section>
+
+        <section id="videos">
+            <h2>Video Tutorials</h2>
+            
+            <div class="video-container">
+                <h3>Fermi Gas Model Explained</h3>
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Fermi Gas Model Tutorial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+            </div>
+            </section>
+
+        <section id="assignments">
+            <h2>Maths & Physics Assignments</h2>
+            
+            <ul class="assignment-list">
+                
+                <li>
+                    <span>Theory of Equations - Assignment 1</span>
+                    <div>
+                        <span class="deadline">Deadline: Oct 30</span>
+                        <a href="assignments/theory_eq_assign1.pdf" class="btn">Download</a>
+                    </div>
+                </li>
+                <li>
+                    <span>Quantum Mechanics - PS 2</span>
+                    <div>
+                        <span class="deadline">Deadline: Nov 15</span>
+                        <a href="assignments/quantum_ps2.pdf" class="btn">Download</a>
+                    </div>
+                </li>
+
+                </ul>
+        </section>
+
+    </div> <footer>
+        <p>&copy; 2026 Maths and Physics Tutor. Built by Ashish Sharma.</p>
+        <p>Host files in your GitHub repository to link them here.</p>
+    </footer>
+
+</body>
+</html>
